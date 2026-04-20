@@ -1,3 +1,3 @@
 export function greet() {
-  return "hello";
+  return "hello from e2e-proposer";
 }
