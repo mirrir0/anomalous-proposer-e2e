@@ -1,3 +1,3 @@
 export function greet() {
-  return "hello";
+  return "Hello! It's wonderful to meet you!";
 }
